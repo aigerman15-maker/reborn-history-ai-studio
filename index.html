@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101522">
+<title>REBORN HISTORY | AI Studio</title>
+<style>
+:root{--bg:#0b1020;--panel:#141c2e;--panel2:#1a253a;--gold:#e5b85c;--text:#f4f1e9;--muted:#9ba8bc;--line:#29364d;--green:#57c99a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#26314b 0,transparent 34%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:980px;margin:auto;padding:18px 15px 40px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0 20px}.brand{display:flex;align-items:center;gap:11px}.logo{width:44px;height:44px;border-radius:13px;background:linear-gradient(145deg,#f3d48a,#a9752e);display:grid;place-items:center;color:#151a26;font-weight:900;font-size:20px}.brand h1{font-size:17px;letter-spacing:1.5px;margin:0}.brand p{margin:2px 0 0;color:var(--muted);font-size:11px;letter-spacing:1.4px}.status{border:1px solid #315d50;color:#8ce0bb;background:#143127;padding:6px 10px;border-radius:30px;font-size:11px;white-space:nowrap}
+.hero{background:linear-gradient(120deg,#1d2b42,#172033 60%,#30291e);border:1px solid #35445c;border-radius:20px;padding:22px;margin-bottom:16px}.eyebrow{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:2px}.hero h2{font-size:clamp(25px,6vw,36px);line-height:1.15;margin:8px 0}.hero p{color:#c1cada;margin:0;max-width:620px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}.card h3{margin:0 0 7px;font-size:15px}.muted{color:var(--muted);font-size:13px}.icon{font-size:22px;margin-bottom:7px}.section{margin:18px 0 9px;font-size:16px}.command{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;margin-top:16px}label{display:block;color:#c5cfdd;font-size:12px;margin:12px 0 6px}input,textarea,select{width:100%;border:1px solid #35445c;background:#0e1626;color:var(--text);padding:13px;border-radius:11px;font:inherit;outline:none}textarea{min-height:84px;resize:vertical}input:focus,textarea:focus,select:focus{border-color:var(--gold)}button{border:0;border-radius:11px;padding:12px 15px;font-weight:700;font-size:14px;cursor:pointer}.primary{background:linear-gradient(120deg,#f0cf83,#c48d3d);color:#171b24;width:100%;margin-top:12px}.secondary{background:#24324a;color:#e8edf5;border:1px solid #3a4b65}.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.actions button{width:100%;text-align:left;min-height:76px}.actions span{display:block;font-size:19px;margin-bottom:3px}.settings{display:grid;grid-template-columns:1fr 1fr;gap:10px}.setting{padding:11px;background:#10192a;border-radius:11px;border:1px solid #26354d}.setting b{display:block;font-size:12px}.setting small{color:var(--muted)}.notice{border-left:3px solid var(--gold);background:#292719;padding:12px;border-radius:8px;color:#e6d9b8;font-size:12px;margin-top:14px}.log{background:#0d1524;border:1px solid var(--line);padding:12px;border-radius:12px;color:#aebbd0;font-size:12px;min-height:55px;white-space:pre-wrap}.footer{text-align:center;color:#77869c;font-size:11px;margin-top:25px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}.hero{padding:30px}.command{padding:22px}}
+@media(max-width:390px){.status{font-size:10px}.settings{grid-template-columns:1fr}.wrap{padding-left:12px;padding-right:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <div class="brand"><div class="logo">RH</div><div><h1>REBORN HISTORY</h1><p>AI YOUTUBE STUDIO</p></div></div>
+ <div class="status">● READY TO CONFIGURE</div>
+</header>
+<section class="hero">
+ <div class="eyebrow">YOUR HISTORY CHANNEL, SIMPLIFIED</div>
+ <h2>Roz ka content.<br>Ek hi command se.</h2>
+ <p>Hindi history documentaries aur Shorts ke liye aapka simple control panel. Topic research se lekar upload tak ka workflow ek jagah.</p>
+</section>
+<h3 class="section">Aap kya banana chahte hain?</h3>
+<div class="grid">
+ <div class="card"><div class="icon">🎬</div><h3>Long Documentary</h3><div class="muted">20–30 minute Hindi video</div></div>
+ <div class="card"><div class="icon">📱</div><h3>YouTube Short</h3><div class="muted">Short-form history content</div></div>
+ <div class="card"><div class="icon">🔎</div><h3>Topic Research</h3><div class="muted">Interesting history ideas</div></div>
+ <div class="card"><div class="icon">🗓️</div><h3>Daily Content</h3><div class="muted">Rozana 1 video ka target</div></div>
+</div>
+<section class="command">
+ <div class="eyebrow">DAILY COMMAND</div>
+ <h3 style="margin:5px 0 0">AI Agent ko kya karna hai?</h3>
+ <label for="cmd">Aapka command</label>
+ <textarea id="cmd">Aaj ki Hindi history documentary banao, 20–30 minute ki, aur YouTube par Public upload ke liye tayyar karo.</textarea>
+ <label for="kind">Content type</label>
+ <select id="kind"><option value="daily">Daily content (1 long video)</option><option value="long">Long documentary</option><option value="short">YouTube Short</option><option value="research">Sirf topic research</option></select>
+ <button class="primary" onclick="runCommand()">▶ RUN MY COMMAND</button>
+ <div class="notice">Yeh abhi front-end starter hai. Real AI research, video rendering, voice generation aur YouTube upload chalane ke liye secure backend, AI service/API aur YouTube authorization connect karna hoga. Button abhi command ko local preview mein dikhata hai—yeh video upload nahi karta.</div>
+ <h3 class="section">Agent activity</h3><div class="log" id="log">Aapka AI Studio tayyar hai. Command likh kar Run dabayein.</div>
+</section>
+<h3 class="section">Aapki channel settings</h3>
+<div class="card">
+ <div class="settings">
+  <div class="setting"><b>Channel</b><small>REBORN HISTORY</small></div>
+  <div class="setting"><b>Language</b><small>Hindi</small></div>
+  <div class="setting"><b>Long video length</b><small>20–30 minutes</small></div>
+  <div class="setting"><b>Daily target</b><small>1 long video</small></div>
+  <div class="setting"><b>Upload visibility</b><small>Public</small></div>
+  <div class="setting"><b>Approval</b><small>Automatic, no review</small></div>
+  <div class="setting"><b>Live streaming</b><small>Disabled</small></div>
+  <div class="setting"><b>Device</b><small>Mobile-friendly</small></div>
+ </div>
+</div>
+<div class="footer">REBORN HISTORY AI STUDIO · Starter website · Securely connect your own accounts</div>
+</div>
+<script>
+function runCommand(){
+ const command=document.getElementById('cmd').value.trim();
+ const kind=document.getElementById('kind').value;
+ const names={daily:'Daily content workflow',long:'Long documentary workflow',short:'Short video workflow',research:'Topic research workflow'};
+ document.getElementById('log').textContent='Command received (local preview)\\nType: '+names[kind]+'\\nCommand: '+command+'\\n\\nNext integration required: AI topic/script service → Hindi voice/video generation → render/storage → YouTube upload authorization.';
+}
+</script>
+</body></html>
